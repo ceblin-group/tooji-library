@@ -181,6 +181,15 @@
  ],
  "hymnals": [
   {
+   "code": "CHORUS",
+   "name": "Choruses",
+   "language": "ak",
+   "licence": "Choruses sung in the Church of Christ, for churches' own use",
+   "file": "hymnals/choruses.json",
+   "bytes": 69696,
+   "hymns": 121
+  },
+  {
    "code": "COC",
    "name": "Church of Christ Hymns (English)",
    "language": "en",
