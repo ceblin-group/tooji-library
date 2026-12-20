@@ -184,18 +184,18 @@
    "code": "CHORUS",
    "name": "Choruses",
    "language": "ak",
-   "licence": "Choruses sung in the Church of Christ, for churches' own use",
+   "licence": "",
    "file": "hymnals/choruses.json",
-   "bytes": 69696,
+   "bytes": 69636,
    "hymns": 121
   },
   {
    "code": "COC",
    "name": "Church of Christ Hymns (English)",
    "language": "en",
-   "licence": "Church of Christ hymnal (CoC Hymns 2011), for the church's own use",
+   "licence": "",
    "file": "hymnals/coc.json",
-   "bytes": 164304,
+   "bytes": 164238,
    "hymns": 190
   },
   {
@@ -211,9 +211,9 @@
    "code": "TWI",
    "name": "Church of Christ Hymns (Twi)",
    "language": "ak",
-   "licence": "Church of Christ hymnal (CoC Hymns 2011), for the church's own use",
+   "licence": "",
    "file": "hymnals/twi.json",
-   "bytes": 150456,
+   "bytes": 150390,
    "hymns": 196
   }
  ]
