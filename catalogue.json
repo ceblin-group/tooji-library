@@ -1,6 +1,6 @@
 {
  "format": "tooji-library/1",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "bibles": [
   {
    "code": "ASV",
@@ -186,8 +186,8 @@
    "language": "en",
    "licence": "Church of Christ hymnal (CoC Hymns 2011), for the church's own use",
    "file": "hymnals/coc.json",
-   "bytes": 131687,
-   "hymns": 154
+   "bytes": 164304,
+   "hymns": 190
   },
   {
    "code": "MHB",
@@ -204,8 +204,8 @@
    "language": "ak",
    "licence": "Church of Christ hymnal (CoC Hymns 2011), for the church's own use",
    "file": "hymnals/twi.json",
-   "bytes": 149601,
-   "hymns": 195
+   "bytes": 150456,
+   "hymns": 196
   }
  ]
 }
