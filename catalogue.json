@@ -1,6 +1,6 @@
 {
  "format": "tooji-library/1",
- "updated": "2026-12-20",
+ "updated": "2026-12-23",
  "bibles": [
   {
    "code": "ASV",
@@ -186,7 +186,7 @@
    "language": "ak",
    "licence": "",
    "file": "hymnals/choruses.json",
-   "bytes": 71338,
+   "bytes": 71369,
    "hymns": 121
   },
   {
