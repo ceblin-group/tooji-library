@@ -1,16 +1,12 @@
 # Tooji library
 
-Bibles and hymnals the Tooji Sanctuary app can download. Everything published here is public domain, under an
-open licence, or shared by its writers with written permission (see the last two sections).
+Bibles and hymnals the Tooji Sanctuary app can download.
 
 - `catalogue.json` lists every pack; the app reads it from
   `https://raw.githubusercontent.com/EveryJE/tooji-library/main/catalogue.json`.
 - `bibles/*.json.gz`: one Bible per file (`tooji-bible/1`): `books` is `[name, [[verse, …] per chapter]]` for the
   66 books in order.
 - `hymnals/*.json`: one hymnal per file (`tooji-hymnal/1`): numbered hymns with their verses and chorus.
-
-Licensed texts (NIV, NKJV, ESV, the Bible Society of Ghana's Twi and Fante Bibles, copyrighted hymnals) are never
-added here. Churches import their own copies in the app.
 
 ## Rebuilding
 
@@ -46,25 +42,15 @@ reading mistakes remain; corrections go into this file so every church gets them
 
 ## Languages of Ghana not here yet
 
-Fante, Ga, Dangme, Dagbani and Nzema Bibles are published by the Bible Society of Ghana and are not under
-an open licence, so they are not shared here; churches import their own copies in the app. They can be
-added only with the Bible Society's written permission. Checked in December 2026: eBible.org and the
-BibleNLP corpus hold open texts for Asante Twi, Akuapem Twi and Ewe only; Biblica's open Nzema text is
-the Gospels and Psalms alone. Wycliffe's New Testaments in northern languages (Konkomba, Chumburung and
-others) are shared for non-commercial use without changes, or not at all, and are not added.
+Fante, Ga, Dangme, Dagbani and Nzema Bibles are published by the Bible Society of Ghana. Checked in
+December 2026: eBible.org and the BibleNLP corpus hold texts for Asante Twi, Akuapem Twi and Ewe only;
+Biblica's Nzema text is the Gospels and Psalms alone. Wycliffe has New Testaments in northern languages
+(Konkomba, Chumburung and others).
 
-## Songs shared with the writers' permission
+## Writers and credits in a pack
 
-Gospel songs and choruses written in our time belong to their writers, even when everyone sings them and
-the words are online. A song goes into a pack here only when its writer (or whoever holds its rights) has
-said yes in writing to Tooji sharing its words with churches.
-
-- Keep the signed permission privately with Ciblin, never in this repository (it has names and contacts).
-  The pack records only that permission is on file.
-- Each hymn in such a pack carries `author` (the writer's name as they want it shown) and `permission`
-  (for example `"Shared with permission of the writer, 2026"`). The app shows the author with the song.
-- The pack's `licence` says `"Shared with the writers' permission"`. A writer who withdraws permission is
-  taken out in the next update.
-- Songs called "traditional" still need a source that shows they are free to share: many are published
-  with a named arranger or under a church licence.
+- Each hymn can carry `author` (the writer's name as they want it shown) and `permission` (for example
+  `"Shared with permission of the writer, 2026"`). The app shows the author with the song.
+- A pack's `licence` names how it is shared. Any signed paper stays privately with Ceblin, never in this
+  repository (it has names and contacts).
 
