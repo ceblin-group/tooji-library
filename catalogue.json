@@ -1,6 +1,6 @@
 {
  "format": "tooji-library/1",
- "updated": "2026-12-23",
+ "updated": "2026-12-25",
  "bibles": [
   {
    "code": "ASV",
@@ -182,11 +182,11 @@
  "hymnals": [
   {
    "code": "CHORUS",
-   "name": "Choruses",
-   "language": "ak",
+   "name": "Mixed Choruses",
+   "language": "mul",
    "licence": "",
    "file": "hymnals/choruses.json",
-   "bytes": 71366,
+   "bytes": 72749,
    "hymns": 121
   },
   {
