@@ -1,6 +1,6 @@
 {
  "format": "tooji-library/1",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "bibles": [
   {
    "code": "ASV",
@@ -213,8 +213,9 @@
    "language": "ak",
    "licence": "",
    "file": "hymnals/twi.json",
-   "bytes": 150390,
-   "hymns": 196
+   "bytes": 150402,
+   "hymns": 196,
+   "key": "COC"
   }
  ]
 }

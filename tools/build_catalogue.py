@@ -17,7 +17,7 @@ def main(root, include_all):
             continue
         entries["hymnals"].append({"code": d["code"], "name": d["name"], "language": d["language"], "licence": d["licence"],
                                    "file": f"hymnals/{f}", "bytes": os.path.getsize(os.path.join(root, "hymnals", f)),
-                                   "hymns": len(d["hymns"])})
+                                   "hymns": len(d["hymns"]), **({"key": d["key"]} if d.get("key") else {})})
     entries["bibles"].sort(key=lambda e: (e["language"] != "en", e["language"], e["name"]))
     cat = {"format": "tooji-library/1", "updated": datetime.date.today().isoformat(), **entries}
     json.dump(cat, open(os.path.join(root, "catalogue.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
